@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
     spec.name                   = "onnxruntime-c"
-    spec.version                = "1.30.0"
+    spec.version                = "1.31.1"
     spec.authors                = { "ONNX Runtime" => "onnxruntime@microsoft.com" }
     spec.source                 = { :http => "https://github.com/mybigday/bricks-onnxruntime-ios/archive/refs/tags/v#{spec.version}.zip" }
     spec.license                = { :type => "MIT", :file => "LICENSE" }
